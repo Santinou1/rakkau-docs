@@ -1,0 +1,202 @@
+{
+  "main": {
+    "id": "ad73d2dd622f8c8f",
+    "type": "split",
+    "children": [
+      {
+        "id": "77ef726ac1419fe6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b62a3046a20bc63b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "FEDERACION -- OAUTH.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "FEDERACION -- OAUTH"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ae0538c7e4d9e7f3",
+    "type": "split",
+    "children": [
+      {
+        "id": "1926867b7629b442",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f34c03d826591438",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "0dc0dddace47be19",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "276c887b7045f2f4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "338420e224904da7",
+    "type": "split",
+    "children": [
+      {
+        "id": "fcc87430cd8e0c39",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7bb11151218e7995",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "01- Introduccion a IAM.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de 01- Introduccion a IAM"
+            }
+          },
+          {
+            "id": "fec82d579fc7c6f9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "01- Introduccion a IAM.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de 01- Introduccion a IAM"
+            }
+          },
+          {
+            "id": "7a37338c17b9063d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "1e2269d1fbb0d2f5",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "05e625f1728cf55f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "01- Introduccion a IAM.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de 01- Introduccion a IAM"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "b62a3046a20bc63b",
+  "lastOpenFiles": [
+    "Rakkau/Introduccion a IAM/01- Introduccion a IAM.md",
+    "FEDERACION -- OAUTH.md",
+    "Pasted image 20260109022005.png",
+    "Pasted image 20260109021647.png",
+    "Pasted image 20260109021302.png",
+    "Pasted image 20260109021213.png",
+    "02- Conceptos , Terminologia de IAM.md",
+    "Rakkau/OAUTH",
+    "iam_intro_resumen.md",
+    "Rakkau/Introduccion a IAM",
+    "Rakkau",
+    "Bienvenido.md",
+    "desktop.ini"
+  ]
+}
