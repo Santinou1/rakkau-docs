@@ -37,7 +37,7 @@ Entonces la Aduana confia en la entidad que creo y valido tu pasaporte
 
 ![[Pasted image 20260109022005.png]]
 
-**Resource Owner** : Seria el Usuario, quien es el que va a acceder a visualizar el recurso
+**Resource Owner : Seria el Usuario, quien es el que va a acceder a visualizar el recurso
 **Client** : Seria por ejemplo quien es el que se va a delegar la federacion que app.
 Si queres por ejemplo consumir los contactos de Google en Linkedin. 
 Te vas a logear por google, Entonces el Resource Owner Serias vos, y el Client Linkedin porque es la APP que quiere visualizar datos de google.
